@@ -1,0 +1,8 @@
+id,nome,cognome,ruolo,dipartimento,stipendio,dataAssunzione
+1,Mario,Rossi,prjazienda.Sviluppatore,IT,45000.0,2020-01-15
+2,Anna,Bianchi,prjazienda.ProjectManager,IT,60000.0,2018-03-22
+3,Giuseppe,Verdi,prjazienda.Contabile,Finanza,48000.0,2019-07-10
+id,nome,cognome,ruolo,dipartimento,stipendio,dataAssunzione
+1,Mario,Rossi,prjazienda.Sviluppatore,IT,45000.0,2020-01-15
+2,Anna,Bianchi,prjazienda.ProjectManager,IT,60000.0,2018-03-22
+3,Giuseppe,Verdi,prjazienda.Contabile,Finanza,48000.0,2019-07-10
