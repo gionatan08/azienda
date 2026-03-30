@@ -60,6 +60,7 @@ public class Main {
             }
 
         } catch (Exception e) {
+            
             e.printStackTrace();
         }
         try(BufferedWriter writer = new BufferedWriter(new FileWriter("Nuovo.txt", true))){
@@ -84,10 +85,25 @@ public class Main {
     e.printStackTrace();
 }
 
+    for (Dipendente d : people) {
+        System.out.println(d.calcolaStipendio());
+    }
 for (Dipendente d : people) {
-    System.out.println(d.calcolaStipendio());
+    departmentDetails(d);
 }
     }
+        static void departmentDetails(Dipendente d){
+        if(d.getDipartimento().equals("IT")){
+            System.out.println(d.getId() + "," +
+                      d.getNome() + "," +
+                      d.getCognome() + "," +
+                      d.getClass().getName().replace(" ", "") + "," +
+                      d.getDipartimento() + "," +
+                      d.getStipendio() + "," +
+                      d.getData());
+        }
+
+}
 }
 
 
